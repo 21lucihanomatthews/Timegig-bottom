@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+/* 💃 Happy Dancing Emojis - Dynamic & High-Performance Keyframes 🕺 */
+
+@keyframes emoji-bounce-wiggle {
+  0%, 100% {
+    transform: translateY(0) scale(1) rotate(0deg);
+  }
+  20% {
+    transform: translateY(-6px) scale(1.15, 0.9) rotate(-8deg);
+  }
+  40% {
+    transform: translateY(0) scale(0.9, 1.1) rotate(0deg);
+  }
+  60% {
+    transform: translateY(-4px) scale(1.05, 0.95) rotate(8deg);
+  }
+  80% {
+    transform: translateY(0) scale(1, 1) rotate(0deg);
+  }
+}
+
+@keyframes emoji-float-rock {
+  0%, 100% {
+    transform: translateY(0) rotate(-6deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(6deg);
+  }
+}
+
+@keyframes emoji-samba-swing {
+  0%, 100% {
+    transform: translateX(0) scaleX(1) rotate(-12deg);
+  }
+  25% {
+    transform: translateX(-4px) scaleX(0.9) rotate(-3deg);
+  }
+  50% {
+    transform: translateX(0) scaleX(1) rotate(12deg);
+  }
+  75% {
+    transform: translateX(4px) scaleX(0.9) rotate(3deg);
+  }
+}
+
+@keyframes emoji-happy-jump {
+  0%, 100% {
+    transform: translateY(0) scale(1, 1);
+  }
+  25% {
+    transform: translateY(0) scale(1.25, 0.75);
+  }
+  45% {
+    transform: translateY(-14px) scale(0.85, 1.2);
+  }
+  65% {
+    transform: translateY(-14px) scale(1, 1);
+  }
+  80% {
+    transform: translateY(0) scale(1.15, 0.85);
+  }
+}
+
+.emoji-dance-1 {
+  animation: emoji-bounce-wiggle 1.6s ease-in-out infinite;
+  display: inline-block;
+  transform-origin: bottom center;
+}
+
+.emoji-dance-2 {
+  animation: emoji-float-rock 2.2s ease-in-out infinite;
+  display: inline-block;
+  transform-origin: center center;
+}
+
+.emoji-dance-3 {
+  animation: emoji-samba-swing 1.4s ease-in-out infinite;
+  display: inline-block;
+  transform-origin: bottom center;
+}
+
+.emoji-dance-4 {
+  animation: emoji-happy-jump 1.8s cubic-bezier(0.28, 0.84, 0.42, 1) infinite;
+  display: inline-block;
+  transform-origin: bottom center;
+}
+

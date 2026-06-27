@@ -1,0 +1,6 @@
+{
+  "name": "TimeGiG",
+  "description": "A time-based gig marketplace for services and professional networking.",
+  "requestFramePermissions": ["geolocation", "camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
